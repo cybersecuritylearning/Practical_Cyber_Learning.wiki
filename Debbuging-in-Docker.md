@@ -15,3 +15,25 @@ debugpy.listen(('0.0.0.0', 9001))
 debugpy.wait_for_client()
 print("connected")
 ```
+
+### Step three
+
+We have to add an entry in the launch.json file like follows:
+```
+     {
+ "name": "Remote Attach",
+            "type": "python",
+            "request": "attach",
+            "connect": {
+                "host": "0.0.0.0",
+                "port": 9001
+            },
+            "pathMappings": [
+                {
+                    "localRoot": "${workspaceFolder}/src/server",
+                    "remoteRoot": "."
+                }
+            ],
+            "justMyCode": true
+        },
+```
