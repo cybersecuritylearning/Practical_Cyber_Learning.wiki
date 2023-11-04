@@ -37,3 +37,7 @@ We have to add an entry in the launch.json file like follows:
             "justMyCode": true
         },
 ```
+Now, you can go to script files and put your breakpoints like normal and run the Remote Attach playbook from the debug section of VSCode.
+
+
+When you deploy your app, comment all the code from the debbuging part and from the docker-compose and put again 16 workers at gunicorn.
