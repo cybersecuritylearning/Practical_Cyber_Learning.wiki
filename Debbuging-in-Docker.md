@@ -2,12 +2,12 @@
 
 ### First step
 
- On the docker-compose file, we have to set, on the python server **cyberpython**, the number of workers to be 1 (**--workers**) in the gunicorn command.
+ On the **docker-compose.yaml** file, we have to set, on the python server **cyberpython**, the number of workers to be 1 (**--workers**) in the gunicorn command also we have to set the numbers of replicas from 2 to 1.
 We have to expose a port from the same image, like 9001:9001.
 
 ### Step two
 
-We have to add some code on the /src/server/wsgi.py file.
+We have to add some code on the **/src/server/wsgi.py** file.
 ```
 import debugpy
 
@@ -40,4 +40,4 @@ We have to add an entry in the launch.json file like follows:
 Now, you can go to script files and put your breakpoints like normal and run the Remote Attach playbook from the debug section of VSCode.
 
 
-When you deploy your app, comment all the code from the debbuging part and from the docker-compose and put again 16 workers at gunicorn.
+When you deploy your app, comment all the code from the debbuging part and from the docker-compose and put again 16 workers at gunicorn and the number of replicas from 1 to 2.
