@@ -41,3 +41,7 @@ Now, you can go to script files and put your breakpoints like normal and run the
 
 
 When you deploy your app, comment all the code from the debbuging part and from the docker-compose and put again 16 workers at gunicorn and the number of replicas from 1 to 2.
+
+# VERY Important
+
+After you do all the setup, you have to run the debug confing from vscode when you start your docker and you access the app from browser. Even though you don't any breakpoints it's a must, otherwise it hangs.
