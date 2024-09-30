@@ -44,4 +44,4 @@ When you deploy your app, comment all the code from the debbuging part and from 
 
 # VERY Important
 
-After you do all the setup, you have to run the debug confing from vscode when you start your docker and you access the app from browser. Even though you don't any breakpoints it's a must, otherwise it hangs.
+After you do all the setup, you have to run the debug config from vscode when you start your docker and you access the app from browser. Even though you don't any breakpoints it's a must, otherwise it hangs.
